@@ -4,8 +4,6 @@
 
 🚀 Full-Stack Developer specializing in the MERN stack, focused on building scalable, high-performance web applications.
 
-💡 I enjoy solving real-world problems through code and continuously improving my skills in system design, development, and optimization.
-
 ---
 
 ## 🔧 Tech Stack
