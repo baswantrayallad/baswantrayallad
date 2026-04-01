@@ -17,7 +17,7 @@
 ---
 
 ## 📫 Connect With Me
-- 💼 LinkedIn: (Add your link)
+- 💼 LinkedIn: https://www.linkedin.com/in/baswantrayallad01/
 - 💻 GitHub: https://github.com/baswantrayallad
 
 
