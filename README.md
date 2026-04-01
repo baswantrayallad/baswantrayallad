@@ -18,7 +18,7 @@
 
 ## 📫 Connect With Me
 - 💼 LinkedIn: (Add your link)
-- 💻 GitHub: https://github.com/your-username
+- 💻 GitHub: https://github.com/baswantrayallad
 
 
 # 💻 Tech Stack:
